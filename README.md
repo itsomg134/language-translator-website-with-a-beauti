@@ -14,6 +14,9 @@ A stunning, interactive language translation web application featuring a mesmeri
 - **Smooth Animations**: Micro-interactions and transitions throughout the interface
 - **Responsive Layout**: Fully optimized for desktop, tablet, and mobile devices
 
+  <img width="1916" height="975" alt="image" src="https://github.com/user-attachments/assets/5e99c4fc-e5e7-4220-9a7a-4636bd817b30" />
+
+
 ### 🔤 Translation Capabilities
 - **12 Languages Supported**: English, Spanish, French, German, Italian, Portuguese, Russian, Japanese, Korean, Chinese, Arabic, and Hindi
 - **Instant Translation**: Real-time text translation between any language pair
